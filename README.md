@@ -1,6 +1,6 @@
 # n8n Workflows Showcase
 
-> Cuatro workflows de produccion construidos con n8n, IA y APIs externas. Cada uno resuelve un problema concreto de e-commerce / atencion al cliente / generacion de demanda y se publica con arquitectura documentada, SQL, ejemplos curl y coleccion Postman.
+> Cuatro workflows de demostracion construidos con n8n, IA y APIs externas. Cada uno resuelve un problema concreto de e-commerce / atencion al cliente / generacion de demanda y se publica con arquitectura documentada, SQL, ejemplos curl y coleccion Postman.
 
 Los workflows estan **construidos desde cero como demos generalizadas** — no son codigo de proyectos bajo contrato. Las tiendas y clientes mencionados (ACME Store, ACME Corp, Bella Studio) son ficticios; los datos son sinteticos.
 
